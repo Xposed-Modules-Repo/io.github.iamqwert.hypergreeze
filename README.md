@@ -27,13 +27,13 @@
 ### 环境要求
 
 - **系统**：HyperOS 3 / 4（Android 15+）
-- **框架**：LSPosed（API ≥ 102）
+- **框架**：支持标准 libxposed API 102 的管理器（如最新版 LSPosed 或 Vector）
 - **服务**：设备已启用 Google Play 服务（GMS）
 
 ### 安装步骤
 
 1. 下载并安装最新 Release APK
-2. 在 LSPosed 管理器中启用模块，勾选作用域：**系统框架（`system`）** 与 **电量和性能（`com.miui.powerkeeper`）**
+2. 在模块管理器中启用模块，勾选作用域：**系统框架（`system`）** 与 **电量和性能（`com.miui.powerkeeper`）**
 3. **初次使用需重启**；后续更新会热重载自动生效，若无则仍需手动重启设备
 4. 打开模块，勾选需要接收 FCM 推送的应用（GMS 始终自动受保护，无需勾选）
 5. 切到底栏 **「记录」** 页，确认连接状态为「已连接」且钩子装载正常
@@ -59,7 +59,7 @@
 HyperGreeze removes Xiaomi HyperOS 3 / 4 (Android 15+) background broadcast, alarm, and freeze restrictions on Google Play services (GMS) and allowlisted apps so Firebase Cloud Messaging (FCM) push notifications are delivered reliably.
 
 - **Scope**: System Framework (`system`) and Battery and Performance (`com.miui.powerkeeper`)
-- **Requirements**: HyperOS 3 / 4 (Android 15+), LSPosed API ≥ 102, working GMS
+- **Requirements**: HyperOS 3 / 4 (Android 15+), libxposed API ≥ 102 Manager, working GMS
 - **Docs**: [README (EN)](https://github.com/iamqwert/HyperGreeze/blob/main/README_EN.md) · [User Guide](https://github.com/iamqwert/HyperGreeze/blob/main/HELP_EN.md) · [Source Code](https://github.com/iamqwert/HyperGreeze)
 
 ---
